@@ -1,0 +1,3 @@
+files:
+  - source: /wsg-translation/en.json
+    translation: /wsg-translation/%locale%.json
